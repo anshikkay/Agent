@@ -1,0 +1,194 @@
+[
+  {
+    "app": "Podio",
+    "category": "CRM and Sales",
+    "one_liner": "Podio is a customizable work management and CRM platform that provides a flexible API for integrating and automating workflows.",
+    "auth_methods": [
+      "OAuth2 (Server-side)",
+      "OAuth2 (Client-side)",
+      "Username & password flow",
+      "App authentication flow"
+    ],
+    "self_serve": "unclear",
+    "api_surface": "REST",
+    "api_breadth": "unclear",
+    "mcp_exists": false,
+    "mcp_link": null,
+    "buildability_verdict": "ready",
+    "main_blocker": null,
+    "evidence_url": "https://developers.podio.com/authentication",
+    "confidence": 5,
+    "notes": "Podio's API is highly buildable for AI agents, offering multiple OAuth flows. Especially useful is the 'App authentication flow' which allows interacting with a single Podio app without requiring user-specific credentials."
+  },
+  {
+    "app": "HubSpot",
+    "category": "CRM and Sales",
+    "one_liner": "A leading customer relationship management platform that offers APIs to manage CRM data, marketing, CMS, and reporting.",
+    "auth_methods": [
+      "OAuth 2.0",
+      "API key"
+    ],
+    "self_serve": "unclear",
+    "api_surface": "REST",
+    "api_breadth": "Covers CRM, CMS, Marketing, and Reporting APIs with HTTP methods GET, POST, PUT, and DELETE.",
+    "mcp_exists": false,
+    "mcp_link": null,
+    "buildability_verdict": "ready",
+    "main_blocker": null,
+    "evidence_url": "https://moldstud.com/articles/p-hubspot-api-guide-answering-top-developer-questions",
+    "confidence": 5,
+    "notes": "HubSpot provides a robust REST API surface covering multiple business domains with OAuth 2.0 authentication and structured JSON responses, making it highly suitable for AI agent integrations."
+  },
+  {
+    "app": "Pylon",
+    "category": "Support and Helpdesk",
+    "one_liner": "Pylon is a customer support platform that provides an API to programmatically access and take action on customers and issues.",
+    "auth_methods": [
+      "api_token"
+    ],
+    "self_serve": "unclear",
+    "api_surface": "unclear",
+    "api_breadth": "Allows fetching customer information, fetching issues, and creating issues programmatically.",
+    "mcp_exists": false,
+    "mcp_link": null,
+    "buildability_verdict": "ready",
+    "main_blocker": null,
+    "evidence_url": "https://docs.usepylon.com/pylon-docs/developer/api",
+    "confidence": 4,
+    "notes": "The API allows programmatic management of support issues and customer details using API tokens created by Admin users. The GitBook documentation itself supports AI agent querying natively via URL query parameters."
+  },
+  {
+    "app": "Front",
+    "category": "Support and Helpdesk",
+    "one_liner": "A customer operations platform that centralizes communication channels with native Model Context Protocol (MCP) support for AI clients.",
+    "auth_methods": [
+      "bearer_token",
+      "oauth"
+    ],
+    "self_serve": "unclear",
+    "api_surface": "REST",
+    "api_breadth": "Core API resources including conversations, contacts, inboxes, channels, accounts, drafts, tags, messages, and SCIM provisioning.",
+    "mcp_exists": true,
+    "mcp_link": null,
+    "buildability_verdict": "ready",
+    "main_blocker": null,
+    "evidence_url": "https://dev.frontapp.com/docs/authentication",
+    "confidence": 5,
+    "notes": "Front explicitly provides an 'MCP server' token scope designed to connect Front data directly to AI clients like Claude and ChatGPT, making it highly prepared for AI-agent integrations."
+  },
+  {
+    "app": "GoHighLevel",
+    "category": "Marketing Ads Email Social",
+    "one_liner": "A comprehensive CRM platform offering complete REST APIs for contacts, conversations, calendars, opportunities, payments, and webhooks.",
+    "auth_methods": [
+      "OAuth 2.0",
+      "Private Integration Token"
+    ],
+    "self_serve": "unclear",
+    "api_surface": "REST",
+    "api_breadth": "CRM & Contacts, Conversations (SMS/email/calls), Calendar & Events, Opportunities, Payments, and Webhooks.",
+    "mcp_exists": false,
+    "mcp_link": null,
+    "buildability_verdict": "ready",
+    "main_blocker": null,
+    "evidence_url": "https://marketplace.gohighlevel.com/docs/",
+    "confidence": 5,
+    "notes": "GoHighLevel (represented by leadconnectorhq.com in the endpoints) offers robust, developer-friendly REST APIs with standard OAuth 2.0 and Private Integration Token support, making it well-suited for AI agent integrations."
+  },
+  {
+    "app": "Zendesk",
+    "category": "Support and Helpdesk",
+    "one_liner": "A leading customer service platform offering support ticket management, customer service portals, and extensive API integrations.",
+    "auth_methods": [
+      "API Token",
+      "OAuth2",
+      "Basic Authentication"
+    ],
+    "self_serve": "trial",
+    "api_surface": "REST",
+    "api_breadth": "High (comprehensive coverage of tickets, users, organizations, requests, and help center articles)",
+    "mcp_exists": true,
+    "mcp_link": "https://github.com/v-b-g/mcp-server-zendesk",
+    "buildability_verdict": "ready",
+    "main_blocker": null,
+    "evidence_url": "https://developer.zendesk.com/api-reference/introduction/security-and-auth/",
+    "confidence": 5,
+    "notes": "Zendesk provides mature REST APIs supporting both personal API tokens and Global OAuth (required for distributing public bots/apps), making it highly suitable as an AI-agent toolkit."
+  },
+  {
+    "app": "Telegram",
+    "category": "Communications and Messaging",
+    "one_liner": "A cloud-based instant messaging service providing highly extensible APIs for bots, user-level clients, and automation.",
+    "auth_methods": [
+      "bot_token",
+      "phone_verification",
+      "qr_code",
+      "passkey"
+    ],
+    "self_serve": "free",
+    "api_surface": "REST",
+    "api_breadth": "Extensive API surface including the simple HTTP-based Bot API and the advanced MTProto API for user-client automation, supporting text, media, channels, groups, and interactive web apps.",
+    "mcp_exists": true,
+    "mcp_link": "https://github.com/imartingrave/mcp-telegram",
+    "buildability_verdict": "ready",
+    "main_blocker": null,
+    "evidence_url": "https://core.telegram.org/api/auth",
+    "confidence": 5,
+    "notes": "Telegram is a premier platform for hosting AI agents. It features a lightweight REST-like Bot API for basic automation and a custom binary MTProto API for rich user-level bot actions, both of which are free to use."
+  },
+  {
+    "app": "Pipedrive",
+    "category": "CRM and Sales",
+    "one_liner": "A sales pipeline-focused CRM designed to help businesses manage leads, track activities, and automate sales workflows.",
+    "auth_methods": [
+      "oauth2",
+      "api_key"
+    ],
+    "self_serve": "trial",
+    "api_surface": "REST",
+    "api_breadth": "Comprehensive CRM endpoints covering deals, leads, activities, persons, organizations, pipelines, and products.",
+    "mcp_exists": false,
+    "mcp_link": null,
+    "buildability_verdict": "ready",
+    "main_blocker": null,
+    "evidence_url": "https://pipedrive.readme.io/docs/core-api-concepts-authentication",
+    "confidence": 5,
+    "notes": "Pipedrive actively supports AI agents by publishing an llms.txt index file at https://pipedrive.readme.io/llms.txt which provides OpenAPI schemas and Markdown documentation. Authentication is standard via OAuth 2.0 or an x-api-token header."
+  },
+  {
+    "app": "Zoho Cliq",
+    "category": "Communications and Messaging",
+    "one_liner": "A real-time team communication and collaboration platform featuring extensive developer tools for bots, widgets, and integrations.",
+    "auth_methods": [
+      "OAuth 2.0"
+    ],
+    "self_serve": "free",
+    "api_surface": "REST",
+    "api_breadth": "Comprehensive API covering messages, channels, bots, widgets, slash commands, users, and organizational settings.",
+    "mcp_exists": false,
+    "mcp_link": null,
+    "buildability_verdict": "ready",
+    "main_blocker": null,
+    "evidence_url": "https://apidocs.cliq.com/",
+    "confidence": 5,
+    "notes": "Zoho Cliq features a highly mature platform for building bots and extensions. It supports webhooks, incoming/outgoing integrations, and has its own Deluge scripting platform alongside standard REST APIs, making it ready for AI-agent integrations."
+  },
+  {
+    "app": "LinkedIn Ads",
+    "category": "Marketing Ads Email Social",
+    "one_liner": "An API to programmatically manage LinkedIn advertising campaigns, creatives, audiences, and analytics reports.",
+    "auth_methods": [
+      "OAuth 2.0"
+    ],
+    "self_serve": "partner_gated",
+    "api_surface": "REST",
+    "api_breadth": "Supports managing organizations, campaign groups, campaigns, creatives, and retrieving analytics metrics.",
+    "mcp_exists": false,
+    "mcp_link": null,
+    "buildability_verdict": "blocked_partial",
+    "main_blocker": "Requires manual application review and business verification for the Marketing Developer Platform, and mandates a three-legged OAuth flow even for server-to-server integrations.",
+    "evidence_url": "https://aeroleads.com/blog/getting-started-with-linkedin-ads-api-developer-documentation/",
+    "confidence": 5,
+    "notes": "Developers must manually apply for 'Marketing Developer Platform' access. The API enforces strict daily rate limits for free accounts (100 requests/day) and requires standard 3-legged OAuth authentication."
+  }
+]
